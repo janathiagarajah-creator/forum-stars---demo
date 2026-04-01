@@ -1,0 +1,75 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="8b=OMihnt}ufw)URMXz^">img</variable><variable id="sC[l4G2~XQsT|}UOx|WX">hudBar</variable><variable id="ukJBgJR|iL=wr^4U_IwM">C_BLACK</variable><variable id="i*ibZNJa-Hzj,-Gjf:3;">C_DARK</variable><variable id="fMz2]G.g$)BxJGv]S?E*">hpW</variable><variable id="+|gCN;4!EGh$A{!E!S-/">playerHP</variable><variable id="Pc|S*L!pz36XjvwUDI]r">PLAYER_MAX_HP</variable><variable id="CnStas1+nDB}{Axv6r/O">hpCol</variable><variable id="pyaqF`r$iWGXSdf+pCwe">C_LGRAY</variable><variable id="=f[4NvBs$LV{x0+-dI;g">hasShield</variable><variable id="jN2$=sDuA0_XFP#~G}9x">shW</variable><variable id="/235A[p1d;sws#vEz4`=">shieldHP</variable><variable id="[*I6rsukgfWx0cxk2M/8">C_BLUE</variable><variable id="f_j_pkvD!,js2l/%p~@N">i</variable><variable id="B81$QEm!sO[2kz.*D#1a">PLAYER_MAX_AMMO</variable><variable id="}aryyctXFw]QhM{EG[4W">px</variable><variable id="#uF*d`S_h^,e7:Q):~%.">playerAmmo</variable><variable id="}_Ek/Vm`#GiH|k2Rf5X~">C_YELLOW</variable><variable id="h0=@BV08*m{nS=HNVyWA">C_ORANGE</variable><variable id="36Dj`Fod2-lvYl(l$rup">C_GRAY</variable><variable id="$iFnhIsV{#qg4K;F/;c1">supW</variable><variable id="Go;#0$i%Rgzc/GH?+;vg">superCharge</variable><variable id="=_qzsr*wyrp5JSN;@fhB">C_PURPLE</variable><variable id="`Wgjw9MyUS-@s[]E`eS?">superReady</variable><variable id="FDZ;35_`[E[.3DEp6eWo">C_PINK</variable><variable id="3(mrK?Oh{Kv]FLJH8QHH">isDashing</variable><variable id="H(n*swu0o3Ut6V%3m/(Y">img2</variable><variable id="JpEmwFO)k2Rl[=NPa*dD">hudTop</variable><variable id="GFwA+vy-R3kj9%Q)6p}^">superPopup</variable><variable id="(%Hz=RY,~jdw[odf_0a]">img3</variable><variable id="m+Pe1%X{q!4.ob_v-J/,">shieldIcon</variable><variable id="2E0f/#g@jC6BPXy/yY7S">img4</variable><variable id="?$~Q#Z%|,+8XW}vx18`F">bar</variable><variable id=";vGGfkV}]i@gj#KHJ|oQ">j</variable><variable id="F~Be.tJ4fuh`Yj-f|WGx">enemies</variable><variable id="Jo(N7y;.,LR;z?)Pm9`x">bar2</variable><variable id="Es|gZl*unufq!xYz(?gt">enemyHPBars</variable><variable id="yZ@kxxo(Qg!Mm7M0IhX/">en</variable><variable id="7D1LC*GdGGN8L8h.O8A?">img5</variable><variable id="PdL2k/D|piy52xnA*k;?">pct</variable><variable id="aNK6Qij[qR?dJGM+;?-M">enemyHPs</variable><variable id="$IgDBdiwnK7,2deDUHGn">enemyMaxHPs</variable><variable id="8MZ##(8c80#IJ4kzwyq%">col</variable><variable id="kU:2tuKBo-Eq^,#8(dAz">gameRunning</variable><variable id="`EQ?qyoK|Urx6Jq;u$d@">rx</variable><variable id="*_)N^j7VM.ihGU#E5J]Q">ry</variable><variable id=":NUs*=g94sB5UhYr@mpJ">playerFacingX</variable><variable id="w53nSKjB*tx-/4yj8L%f">playerFacingY</variable><variable id="1Z^N}hnR0qYRY|j}DpXg">dashTimer</variable><variable id="ivT9W)S??E;la^LFvR02">isInvincible</variable><variable id="kL)B@O[{#l.Y4d}c~8-0">mySprite</variable><variable id="(Hx$JTMcA7}C1RwR4+t?">canShoot</variable><variable id="*1_gDQ1exq$u%#G5+I;N">BULLET_SPEED</variable><variable id="$!Mo$Kx!47Yn!*L3@`Mz">SHOOT_CD_MS</variable><variable id="0ttn=boG@!p5xhpnCola">mag</variable><variable id=":*uWCrA:lOyEqFzxE^{o">dx</variable><variable id=",qA`dSKH+E{ytb(T-}1o">b</variable><variable id="^bGPrT5w@}$#zSSX?qb%">base</variable><variable id="9P(r:|kvxBoj8rZ9RldX">spreads</variable><variable id="`($l(z$Z|6LgyHjH(bHp">SUPER_SPREAD_DEG</variable><variable id="GjP)pg2_mQjXfO6J4lqT">k</variable><variable id="ztw~8boyMc_|rB:DwB82">a</variable><variable id="|*NY)B_sa`2%3H=-%2!b">DASH_DURATION</variable><variable id="I-T@kH)Y5AXS)%kypnJK">mag2</variable><variable id="5i~j;Z[8@E~8e(_(f7B*">DASH_SPEED</variable><variable id="w?6XX)H(pFK]WBGsN_0L">AMMO_REGEN_MS</variable><variable id="QZhZ6=q:W[F[YDrkQ)r6">HP_REGEN_MS</variable><variable id=":YX_Swcl^PCB/,Z*JHY,">sx</variable><variable id="r{Lc{n91:):~dB1|#58V">sy</variable><variable id="H@`e%*z:5UcPaE-EA.c_">LOS_STEPS</variable><variable id="U%F.khy.,r{4~W[:$oH`">dy</variable><variable id="Z_),xEb*-rq:245JwIe]">E_SHOOTER</variable><variable id="43h*):{F`6z|QHU`9d{L">E_TANK</variable><variable id="43zB#mgN/QZx?i;;E1|/">E_SNIPER</variable><variable id="Szl@L;!dr,([ytc.zGX6">en2</variable><variable id="ujgY%Cm+TOQmNt!9O),a">maxHP</variable><variable id="ZyQv0,f*jroS?y8?m9o=">wave</variable><variable id="ki.X]oiRPkGr-+XZNMAg">bar3</variable><variable id="b/*R#rX/5Z|o9nvsJj{n">enemyTypes</variable><variable id="rU(FBk%vV_OKvboJP(Qu">enemyStates</variable><variable id="]akdA)[U74b=H%omDB~U">S_IDLE</variable><variable id="Ygh50~c~tY{*LIrn!a(w">enemyShotCD</variable><variable id="+jPz}~19Ec5mE^=[=YuU">en3</variable><variable id="!o1,s0,*VZ{(Z6@).jnS">type</variable><variable id="OlEM?!@*zZOgp*=4.@5e">dx2</variable><variable id="^P,Z1PuNG`qNJ0PQKgt7">dy2</variable><variable id="`ai9q9p}-F:kXaMjE5{e">ang</variable><variable id="eXco68A|YG.g$ny$hpi0">px2</variable><variable id="Y@k~|Ce=5RC-DY+@Y[01">py</variable><variable id=",~wV:N6-yLqxV_kXdc#e">E_BOSS</variable><variable id="1:2VCHpjt=WUb+h:ZBJ~">spreads2</variable><variable id="m!KBupQk,/X,9^Qn!~YE">m</variable><variable id="dJC{}Zss8.(.Ip]3aHs1">c</variable><variable id="u6(g!f}rw}j-ec:VW/;4">d</variable><variable id="o{]UeL^}p2O#3z`QlUV4">ENEMY_BULLET_SPD</variable><variable id="Yk2;ODmK9DriBz/W(qDQ">enemyBullets</variable><variable id="fx#~_{+mWnhzBgGs|bv=">e</variable><variable id="y?{lF7Ws4+@lSidJV=;4">speed</variable><variable id="kW;P5c`;W2RIXgGB4V1L">f</variable><variable id="QpaM!=3:)qoS;M-#d?rC">n</variable><variable id="%SYJc;;K^T)j#u/?`0:D">en4</variable><variable id="fP`%A=QnI=Y|*7CvYZ7]">type2</variable><variable id="Pc$+^=,e2rZ!2$wgG!L,">hp</variable><variable id="5PhUH^H)|*+JMJp!2Ar8">maxHP2</variable><variable id="pSDyg^^L])j^Z|BzLGD3">dx3</variable><variable id="=7YC,!U[{jzD2Z*RD8-T">dy3</variable><variable id="r5D9?Is}[(*`CGwydxaB">dist</variable><variable id="j@G8u0vl4;!Habeq:=e:">atkRng</variable><variable id="}Q;+SdQ/J;-wQk}mlx~V">aggro</variable><variable id="5DwFYjK0$$:kfqT+$VF*">S_RETREAT</variable><variable id="cNG6v7J7w_7kQW.d@s%}">S_CHASE</variable><variable id="W)dy5;5}xYvO-Y@gQ}lF">S_ATTACK</variable><variable id="Bvg^/awAdS1jqJ(0u!^{">S_STRAFE</variable><variable id="cYsgF21GUua|3Mj{.q/_">speed2</variable><variable id=".0^@+h.o*+PZde~7y0c[">shotDelay</variable><variable id="$)WjyH$B?K(:M{`lQP]{">waveActive</variable><variable id="XV?:B]8Lc4r`vo}NN7bq">bx</variable><variable id="OBaXwYT[?I:kd%vxKZ[{">P_HP</variable><variable id="vtsCr{/)l-D]+Ox?i*C+">P_SHIELD</variable><variable id="(`iZh*8kysNMFFSMpKrk">count</variable><variable id="~k5n|-5.`i2oV{Rbq:[p">r</variable><variable id="/8BoETjW50@{YA1O(rk:">type3</variable><variable id="dKc?Jea4yM3si6-S4Zw,">sy2</variable><variable id="Pp(OU;)i(s1-jajeVJ5F">sx2</variable><variable id="eB]}zqd678)N2Bd1/r#E">score</variable><variable id="tUcyWb4{qTNR?v,pj$)x">kills</variable><variable id="@GyM|O9nrOYcxn`D%)0V">P_GEM</variable><variable id="P%;gJqCjH_6,n(Ko$v7F">P_STAR</variable><variable id="c6e/MX0(O+96IuJSEj%l">P_AMMO</variable><variable id="}`c)jH`?*(.+?3B(Q/+M">P_SPEED</variable><variable id="WTx~#6?cZ-Dlkz8/YY]k">p</variable><variable id="NNnecVEpiSybj,[vw4bk">pickups</variable><variable id="gk-On.=,()/O^0B|9?0%">pickupTypes</variable><variable id="e;uKN+6c:6BZKHZ2{iI/">idx</variable><variable id=";b+]6Voqa#]1Bu2#]2yE">pickup</variable><variable id="uq,=Qhm,#+[GDQbdA_pW">type4</variable><variable id="n80(w#(uBN1(o|C1coMz">gems</variable><variable id="{9h#S5rHy:=MBs:i88+6">GEM_WIN</variable><variable id="t+n1qmZwRrFF!8|saopu">isSpeedBoosted</variable><variable id="`@eOecZL0RHYqz^|9W`o">PLAYER_SPEED</variable><variable id=")(E7lkH]dGEE!zt@,uiY">bullet</variable><variable id="Q/T:qYFXPV3ME=AT5L]J">idx2</variable><variable id="S{b.D=hV4@Je}VYr58pv">enemy</variable><variable id="JwKk3/HtAkk{2#$k4l}l">dx4</variable><variable id="-@EEt^d8yLbm@mM-1)A;">dy4</variable><variable id="^?=y.+2YEmOX=*A^a#[P">dist2</variable><variable id="E`IWrU+m!R}0EKIIpI}0">KNOCKBACK</variable><variable id="zv0K{J#dY?QB2GQkC@9r">SUPER_HITS</variable><variable id=".{KJXE3Pzl^5.l@a;eNP">col2</variable><variable id="tlW%:/rYf%lZb?h:!sYk">C_WHITE</variable><variable id="e9Bs)-lm8t.*.,p0sF:N">ex</variable><variable id="8UV4n9bf6}anMZxM9FFj">ey</variable><variable id="1T,$;Gr+OtS!noy7:A.C">type5</variable><variable id="BUc/azL+h,*TV}%m6$^y">s</variable><variable id="Nofrx+/MIPAV;/uVOS3g">dmg2</variable><variable id="|5!9#(Q2G5pP.vg:bw_4">bi</variable><variable id="=`u^Qp]@GU$Ua4PJ{spT">bi2</variable><variable id="lk576wK~W%7Zw6V3UdMk">dx5</variable><variable id="f`Lj`vS2~Pf8_SP3u{UA">dy5</variable><variable id="1bbWq`R3|7#91+Dk^s7X">dist3</variable><variable id="IoK$:^m%.{-TmSZ;!J@L">active</variable><variable id="8N1@@,n}a0u/OHv]ijs8">TILE_SIZE</variable><variable id="r}%gi!*-kraK?sE,KgB]">ENEMY_SPEED_DEF</variable><variable id="a1S*;]8zeNL@bNHq0Q4F">AGGRO_RANGE</variable><variable id="b=f.7)8)0/NZ|Z[#CI-J">ATTACK_RANGE</variable><variable id="26y%!2D=39~(;vAj^]PU">SNIPER_RANGE</variable><variable id="kuDlGDa9SOlIF1zWy9kb">C_RED</variable><variable id="UH=W^UA+U4:;U|VW@[4:">C_TEAL</variable><variable id="o4beS/{2}_`YLeet[.C?">C_GREEN</variable><variable id="i?1avklWh|=b^kpPT^Bb">C_LBLUE</variable><variable id="Y`/U51%hfmQ,QT.M#vJl">C_BROWN</variable><variable type="KIND_SpriteKind" id="K~Wn0%GmH~nF*pQz=jQ,">Player</variable><variable type="KIND_SpriteKind" id="Jya5BhM,ADjz_V`Uiz/(">Projectile</variable><variable type="KIND_SpriteKind" id="xYG56oA?D%}r;d6~1~h8">Food</variable><variable type="KIND_SpriteKind" id="W{Omf,2o_qD$`VA~]}Ro">Enemy</variable></variables><comment id="FKom=NDrtS(CM~#9F?z2" x="8921" y="7632" w="480" h="120">
+================================================================
+</comment><comment id="Kw_wBy|kwNlRii`hPd9u" x="9446" y="7632" w="480" h="120">
+================================================================
+</comment><comment id="N]hx6*HP}2}OsB@JnCi4" x="9971" y="7632" w="480" h="120">
+================================================================
+</comment><comment id="$OCw%QgycMlY/HrbE0Mg" x="20" y="9341" w="480" h="120">
+================================================================
+SECTION 8 — PLAYER SHOOTING (A button)
+</comment><comment id="g4fCQD)U1)@%]t[W6$5F" x="545" y="9341" w="480" h="120">
+================================================================
+SECTION 9 — PLAYER SUPER (B button)
+</comment><comment id="=yxP*PRc!V;}A?Sq`O5%" x="1070" y="9341" w="480" h="120">
+================================================================
+</comment><comment id="v.{M|63]Zr.`}ILu0B~]" x="1595" y="9341" w="480" h="120">
+================================================================
+</comment><comment id="1B/F.Pm8,9v[rD|EUsw2" x="2120" y="9341" w="480" h="120">
+================================================================
+</comment><comment id="Ux01:}bg:4=s5BY5Hkvp" x="2645" y="9341" w="480" h="120">
+================================================================
+</comment><comment id="t#.qyzKwb^77*7jN|m8V" x="3170" y="9341" w="480" h="120">
+================================================================
+</comment><comment id="fL/dRRz;OWO}[-9ssIf7" x="3695" y="9341" w="480" h="120">
+================================================================
+</comment><comment id="MNI@;WF2A[KmNaPt.^:R" x="4220" y="9341" w="480" h="120">
+================================================================
+</comment><comment id="[UJOOqyw|vG9R_6EQa%2" x="4745" y="9341" w="480" h="120">
+================================================================
+SECTION 17 — PICKUP SYSTEM
+</comment><comment id="Wp2Yi7Tl(ccls1X1O6rk" x="5270" y="9341" w="480" h="120">
+================================================================
+SECTION 18 — COLLISION: PLAYER BULLETS HIT ENEMIES
+</comment><comment id="kQC3[O~v`QhIsKHsv6U`" x="5795" y="9341" w="480" h="120">
+================================================================
+SECTION 19 — COLLISION: ENEMY BULLETS HIT PLAYER
+</comment><comment id="Ml0},;#,GPRt^0ESDWD8" x="6320" y="9341" w="480" h="120">
+================================================================
+SECTION 20 — CLEAN UP EXPIRED ENEMY BULLETS FROM TRACKER
+</comment><comment id="%:iMmZ*AltdWaCt.+H%q" x="6845" y="9341" w="480" h="120">
+================================================================
+SECTION 21 — AMBIENT PICKUP DROPS
+</comment><comment id="7;jscx%(E5PiXYi9?I0:" x="7370" y="9341" w="480" h="120">
+================================================================
+SECTION 22 — GAME OVER &amp; VICTORY
+</comment><comment id="rd^Axf^hGVtt;zx_I#`a" x="7895" y="9341" w="480" h="320">
+================================================================
+BRAWL ARCADE — Full Feature MakeCode Arcade Game
+================================================================
+SETUP BEFORE RUNNING:
+1. In the MakeCode editor, add these custom Sprite Kinds:
+EnemyBullet, HUDElement
+2. Build a tilemap with wall tiles for line-of-sight to work
+3. Set tilemap size to at least 20x15 tiles
+</comment><comment id="BceS7?i0%#h={_B;l9R_" x="8420" y="9341" w="480" h="120">
+================================================================
+SECTION 1 — CONSTANTS
+</comment><comment id="[{OxRN:0I6L{D$0$0hwJ" x="8945" y="9341" w="480" h="120">
+================================================================
+SECTION 2 — GAME STATE VARIABLES
+</comment><comment id="#3=`j[l%1^skn|{j3i^," x="9470" y="9341" w="480" h="120">
+================================================================
+SECTION 3 — PLAYER SPRITE
+</comment><comment id="fOW8|ugTNPj4YwE95Y+G" x="20" y="9706" w="480" h="120">
+================================================================
+SECTION 4 — HUD SPRITES
+All are RelativeToCamera (screen-fixed)
+</comment><comment id="?Q)CRr%6o_|TrUo2Qu_]" x="545" y="9706" w="480" h="120">
+================================================================
+SECTION 23 — BOOT SEQUENCE
+================================================================
+</comment><comment id="?(s(y^n6=L:ix=9[NC7F" x="1070" y="9706" w="168" h="120">
+Pickup type IDs
+</comment><comment id="l./T!1QMf}X#w90,p,z," x="1283" y="9706" w="160" h="120">
+AI States
+</comment></xml>
